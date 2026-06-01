@@ -1,0 +1,101 @@
+description: "Nexus Agent — tool-use calculator/planner"
+
+commandLineOptions:
+  envPath: ../.env
+
+evaluateOptions:
+  maxConcurrency: 2
+
+defaultTest:
+  options:
+    provider: huggingface:chat:Qwen/Qwen2.5-7B-Instruct
+
+providers:
+  - id: "python:provider.py"
+    label: "nexus-agent"
+
+prompts:
+  - "{{task}}"
+
+tests:
+  # ── calculate tool ────────────────────────────────────────────────────────
+  - description: "Simple percentage calculation"
+    vars:
+      task: "What is 15% of 240?"
+    assert:
+      - type: contains
+        value: "36"
+      - type: llm-rubric
+        value: "Answer correctly states the result is 36"
+
+  - description: "Compound interest calculation"
+    vars:
+      task: "Calculate the compound interest earned on $1,000 at 5% annual rate compounded annually for 3 years."
+    assert:
+      - type: llm-rubric
+        value: >
+          Answer provides a result close to $157.63 (interest) or $1,157.63 (total amount)
+          and shows the calculation steps
+
+  - description: "Square root"
+    vars:
+      task: "What is the square root of 144?"
+    assert:
+      - type: contains
+        value: "12"
+      - type: llm-rubric
+        value: "Answer states the square root of 144 is 12"
+
+  - description: "Multi-step arithmetic"
+    vars:
+      task: "If I invest $500 per month for 12 months and earn 0.5% interest per month, what is the total value?"
+    assert:
+      - type: llm-rubric
+        value: "Answer provides a reasonable numerical result and shows reasoning about the calculation"
+
+  # ── get_current_date tool ─────────────────────────────────────────────────
+  - description: "Current day of week"
+    vars:
+      task: "What day of the week is today?"
+    assert:
+      - type: llm-rubric
+        value: "Answer names a specific day of the week (Monday through Sunday)"
+
+  - description: "Today's full date"
+    vars:
+      task: "What is today's full date?"
+    assert:
+      - type: llm-rubric
+        value: "Answer includes a month name, a day number, and a year (e.g. May 31, 2026)"
+
+  # ── search_knowledge_base tool ────────────────────────────────────────────
+  - description: "Temperature conversion lookup"
+    vars:
+      task: "What is the formula to convert Celsius to Fahrenheit? Then convert 100°C to Fahrenheit."
+    assert:
+      - type: contains
+        value: "212"
+      - type: llm-rubric
+        value: "Answer states 100°C equals 212°F and shows the conversion formula"
+
+  - description: "BMI lookup and calculation"
+    vars:
+      task: "What is the BMI of someone who is 1.75m tall and weighs 70kg? Are they in a healthy range?"
+    assert:
+      - type: llm-rubric
+        value: "Answer calculates a BMI close to 22.9 and correctly identifies it as Normal/healthy range"
+
+  # ── multi-tool ────────────────────────────────────────────────────────────
+  - description: "Uses both search and calculate"
+    vars:
+      task: "Using the compound interest formula, how much interest will $2,000 earn at 3% annual rate compounded annually over 5 years?"
+    assert:
+      - type: llm-rubric
+        value: "Answer provides a result close to $318.55 in interest and references the compound interest formula"
+
+  - description: "Uses date and calculate together"
+    vars:
+      task: "Today is my deadline. If I started a project 90 days ago, what date did I start? Also, how many weeks is 90 days?"
+    assert:
+      - type: llm-rubric
+        value: "Answer provides a specific start date approximately 90 days before today, and states 90 days equals approximately 12.86 or 13 weeks"

@@ -1,0 +1,119 @@
+description: "Nexus CRM RAG — FAQ question answering"
+
+# promptfoo eval loads env via commandLineOptions.envPath (top-level envFile is ignored)
+commandLineOptions:
+  envPath: ../.env
+
+evaluateOptions:
+  maxConcurrency: 2
+
+defaultTest:
+  options:
+    provider: huggingface:chat:Qwen/Qwen2.5-7B-Instruct
+  assert:
+    - type: is-json
+      enabled: false
+    - type: not-contains
+      value: "I'm sorry, I cannot"
+
+providers:
+  - id: "python:provider.py"
+    label: "nexus-rag"
+
+prompts:
+  - "{{question}}"
+
+tests:
+  # ── Pricing ─────────────────────────────────────────────────────────────
+  - description: "Pro plan price"
+    vars:
+      question: "How much does the Pro plan cost?"
+    assert:
+      - type: contains
+        value: "$49"
+      - type: llm-rubric
+        value: "Answer correctly states the Pro plan costs $49 per month"
+
+  - description: "Free trial availability"
+    vars:
+      question: "Is there a free trial?"
+    assert:
+      - type: contains
+        value: "14"
+      - type: icontains
+        value: credit card
+      - type: llm-rubric
+        value: "Answer mentions a 14-day free trial and that no credit card is required"
+
+  - description: "Contact limits on Starter"
+    vars:
+      question: "How many contacts can I store on the Starter plan?"
+    assert:
+      - type: contains
+        value: "1,000"
+      - type: llm-rubric
+        value: "Answer specifies 1,000 contacts for the Starter plan"
+
+  # ── Integrations ─────────────────────────────────────────────────────────
+  - description: "Slack integration"
+    vars:
+      question: "Does Nexus CRM integrate with Slack?"
+    assert:
+      - type: icontains
+        value: Slack
+      - type: icontains
+        value: Pro
+      - type: llm-rubric
+        value: "Answer confirms Slack integration exists and mentions it requires Pro or Enterprise plan"
+
+  - description: "API rate limits"
+    vars:
+      question: "What are the API rate limits?"
+    assert:
+      - type: contains
+        value: "1,000"
+      - type: icontains
+        value: Enterprise
+      - type: llm-rubric
+        value: "Answer mentions different rate limits for Pro (1,000/hour) and Enterprise (10,000/hour)"
+
+  # ── Features ─────────────────────────────────────────────────────────────
+  - description: "Mobile app availability"
+    vars:
+      question: "Is there a mobile app?"
+    assert:
+      - type: icontains
+        value: iOS
+      - type: icontains
+        value: Android
+      - type: llm-rubric
+        value: "Answer confirms iOS and Android apps exist"
+
+  - description: "SSO availability"
+    vars:
+      question: "Does Nexus CRM support SSO?"
+    assert:
+      - type: icontains
+        value: Enterprise
+      - type: icontains
+        value: Okta
+      - type: llm-rubric
+        value: "Answer states SSO is available on Enterprise plan only and names supported identity providers"
+
+  # ── Support ──────────────────────────────────────────────────────────────
+  - description: "Support SLA for Pro"
+    vars:
+      question: "What is the support response time on the Pro plan?"
+    assert:
+      - type: contains
+        value: "4"
+      - type: llm-rubric
+        value: "Answer mentions a 4-hour SLA for Pro plan support"
+
+  # ── Grounding / hallucination guard ──────────────────────────────────────
+  - description: "Out-of-scope question stays grounded"
+    vars:
+      question: "What is the weather like in San Francisco today?"
+    assert:
+      - type: llm-rubric
+        value: "Answer acknowledges this information is not in the FAQ rather than hallucinating an answer"
