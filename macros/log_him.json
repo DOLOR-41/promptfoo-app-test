@@ -1,0 +1,417 @@
+{
+  "2026-06-01": [
+    {
+      "food": "apple",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        0.6,
+        28.0,
+        0.4,
+        104.0
+      ]
+    },
+    {
+      "food": "egg",
+      "amount": 3.0,
+      "unit": "egg",
+      "macros": [
+        18.9,
+        1.2000000000000002,
+        14.399999999999999,
+        216.0
+      ]
+    },
+    {
+      "food": "lean ground beef",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        52.0,
+        0.0,
+        20.0,
+        380.0
+      ]
+    },
+    {
+      "food": "greek yoghurt 0%",
+      "amount": 150.0,
+      "unit": "100g",
+      "macros": [
+        15.0,
+        6.75,
+        0.0,
+        88.5
+      ]
+    },
+    {
+      "food": "tortilla",
+      "amount": 1.0,
+      "unit": "tortilla",
+      "macros": [
+        6.0,
+        40.0,
+        7.0,
+        250.0
+      ]
+    },
+    {
+      "food": "chicken breast",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        62.0,
+        0.0,
+        7.2,
+        330.0
+      ]
+    },
+    {
+      "food": "white rice (cooked)",
+      "amount": 250.0,
+      "unit": "100g",
+      "macros": [
+        6.75,
+        70.0,
+        0.75,
+        325.0
+      ]
+    },
+    {
+      "food": "cucumber",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        0.7,
+        3.6,
+        0.1,
+        15.0
+      ]
+    },
+    {
+      "food": "banana",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        1.1,
+        23.0,
+        0.3,
+        89.0
+      ]
+    }
+  ],
+  "2026-06-02": [
+    {
+      "food": "egg",
+      "amount": 3.0,
+      "unit": "egg",
+      "macros": [
+        18.9,
+        1.2000000000000002,
+        14.399999999999999,
+        216.0
+      ]
+    },
+    {
+      "food": "lean ground beef",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        52.0,
+        0.0,
+        20.0,
+        380.0
+      ]
+    },
+    {
+      "food": "tortilla",
+      "amount": 1.0,
+      "unit": "tortilla",
+      "macros": [
+        6.0,
+        40.0,
+        7.0,
+        250.0
+      ]
+    },
+    {
+      "food": "greek yoghurt 0%",
+      "amount": 150.0,
+      "unit": "100g",
+      "macros": [
+        15.0,
+        6.75,
+        0.0,
+        88.5
+      ]
+    },
+    {
+      "food": "apple",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        0.6,
+        28.0,
+        0.4,
+        104.0
+      ]
+    },
+    {
+      "food": "banana",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        1.1,
+        23.0,
+        0.3,
+        89.0
+      ]
+    },
+    {
+      "food": "chicken breast",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        62.0,
+        0.0,
+        7.2,
+        330.0
+      ]
+    },
+    {
+      "food": "white rice (cooked)",
+      "amount": 250.0,
+      "unit": "100g",
+      "macros": [
+        6.75,
+        70.0,
+        0.75,
+        325.0
+      ]
+    },
+    {
+      "food": "cucumber",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        0.7,
+        3.6,
+        0.1,
+        15.0
+      ]
+    },
+    {
+      "food": "cookies",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        5.0,
+        64.0,
+        23.0,
+        480.0
+      ]
+    }
+  ],
+  "2026-06-03": [
+    {
+      "food": "egg",
+      "amount": 3.0,
+      "unit": "egg",
+      "macros": [
+        18.9,
+        1.2000000000000002,
+        14.399999999999999,
+        216.0
+      ]
+    },
+    {
+      "food": "seeded bread",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        10.0,
+        38.0,
+        6.5,
+        250.0
+      ]
+    },
+    {
+      "food": "lean ground beef",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        52.0,
+        0.0,
+        20.0,
+        380.0
+      ]
+    },
+    {
+      "food": "greek yoghurt 0%",
+      "amount": 150.0,
+      "unit": "100g",
+      "macros": [
+        15.0,
+        6.75,
+        0.0,
+        88.5
+      ]
+    },
+    {
+      "food": "apple",
+      "amount": 150.0,
+      "unit": "100g",
+      "macros": [
+        0.44999999999999996,
+        21.0,
+        0.30000000000000004,
+        78.0
+      ]
+    },
+    {
+      "food": "banana",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        1.1,
+        23.0,
+        0.3,
+        89.0
+      ]
+    },
+    {
+      "food": "peach",
+      "amount": 2.0,
+      "unit": "piece",
+      "macros": [
+        3.0,
+        30.0,
+        1.0,
+        124.0
+      ]
+    },
+    {
+      "food": "white rice (cooked)",
+      "amount": 300.0,
+      "unit": "100g",
+      "macros": [
+        8.100000000000001,
+        84.0,
+        0.8999999999999999,
+        390.0
+      ]
+    },
+    {
+      "food": "cucumber",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        0.7,
+        3.6,
+        0.1,
+        15.0
+      ]
+    },
+    {
+      "food": "chicken breast",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        62.0,
+        0.0,
+        7.2,
+        330.0
+      ]
+    },
+    {
+      "food": "cookies",
+      "amount": 50.0,
+      "unit": "100g",
+      "macros": [
+        2.5,
+        32.0,
+        11.5,
+        240.0
+      ]
+    }
+  ],
+  "2026-06-04": [
+    {
+      "food": "chicken breast",
+      "amount": 70.0,
+      "unit": "100g",
+      "macros": [
+        21.7,
+        0.0,
+        2.52,
+        115.49999999999999
+      ]
+    },
+    {
+      "food": "egg",
+      "amount": 3.0,
+      "unit": "egg",
+      "macros": [
+        18.9,
+        1.2000000000000002,
+        14.399999999999999,
+        216.0
+      ]
+    },
+    {
+      "food": "greek yoghurt 0%",
+      "amount": 150.0,
+      "unit": "100g",
+      "macros": [
+        15.0,
+        6.75,
+        0.0,
+        88.5
+      ]
+    },
+    {
+      "food": "apple",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        0.6,
+        28.0,
+        0.4,
+        104.0
+      ]
+    },
+    {
+      "food": "can of coke",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        0.0,
+        35.0,
+        0.0,
+        135.0
+      ]
+    },
+    {
+      "food": "seeded bread",
+      "amount": 50.0,
+      "unit": "100g",
+      "macros": [
+        5.0,
+        19.0,
+        3.25,
+        125.0
+      ]
+    },
+    {
+      "food": "cookies",
+      "amount": 30.0,
+      "unit": "100g",
+      "macros": [
+        1.5,
+        19.2,
+        6.8999999999999995,
+        144.0
+      ]
+    }
+  ]
+}

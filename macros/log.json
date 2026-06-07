@@ -1,0 +1,125 @@
+{
+  "2026-06-03": [
+    {
+      "food": "egg",
+      "amount": 3.0,
+      "unit": "egg",
+      "macros": [
+        18.9,
+        1.2000000000000002,
+        14.399999999999999,
+        216.0
+      ]
+    },
+    {
+      "food": "lean ground beef",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        52.0,
+        0.0,
+        20.0,
+        380.0
+      ]
+    },
+    {
+      "food": "white rice (cooked)",
+      "amount": 80.0,
+      "unit": "100g",
+      "macros": [
+        2.16,
+        22.400000000000002,
+        0.24,
+        104.0
+      ]
+    },
+    {
+      "food": "white rice (cooked)",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        5.4,
+        56.0,
+        0.6,
+        260.0
+      ]
+    },
+    {
+      "food": "seeded bread",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        10.0,
+        38.0,
+        6.5,
+        250.0
+      ]
+    },
+    {
+      "food": "greek yoghurt 0%",
+      "amount": 150.0,
+      "unit": "100g",
+      "macros": [
+        15.0,
+        6.75,
+        0.0,
+        88.5
+      ]
+    },
+    {
+      "food": "apple",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        0.6,
+        28.0,
+        0.4,
+        104.0
+      ]
+    },
+    {
+      "food": "banana",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        1.1,
+        23.0,
+        0.3,
+        89.0
+      ]
+    },
+    {
+      "food": "chicken breast",
+      "amount": 200.0,
+      "unit": "100g",
+      "macros": [
+        62.0,
+        0.0,
+        7.2,
+        330.0
+      ]
+    },
+    {
+      "food": "peach",
+      "amount": 2.0,
+      "unit": "piece",
+      "macros": [
+        3.0,
+        30.0,
+        1.0,
+        124.0
+      ]
+    },
+    {
+      "food": "cookies",
+      "amount": 100.0,
+      "unit": "100g",
+      "macros": [
+        5.0,
+        64.0,
+        23.0,
+        480.0
+      ]
+    }
+  ]
+}

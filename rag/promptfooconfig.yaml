@@ -9,7 +9,7 @@ evaluateOptions:
 
 defaultTest:
   options:
-    provider: huggingface:chat:Qwen/Qwen2.5-7B-Instruct
+    provider: huggingface:chat:Qwen/Qwen2.5-72B-Instruct
   assert:
     - type: is-json
       enabled: false
@@ -39,7 +39,7 @@ tests:
       question: "Is there a free trial?"
     assert:
       - type: contains
-        value: "14"
+        value: "14-day free trial"
       - type: icontains
         value: credit card
       - type: llm-rubric
@@ -50,7 +50,7 @@ tests:
       question: "How many contacts can I store on the Starter plan?"
     assert:
       - type: contains
-        value: "1,000"
+        value: "1,000 contacts"
       - type: llm-rubric
         value: "Answer specifies 1,000 contacts for the Starter plan"
 
@@ -106,7 +106,7 @@ tests:
       question: "What is the support response time on the Pro plan?"
     assert:
       - type: contains
-        value: "4"
+        value: "4-hour"
       - type: llm-rubric
         value: "Answer mentions a 4-hour SLA for Pro plan support"
 
