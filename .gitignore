@@ -17,3 +17,9 @@ __pycache__/
 
 # Giskard generated reports
 giskard_tests/giskard_report_*.html
+
+# promptfoo red-team generated artifacts (regenerable from *.promptfooconfig.yaml)
+redteam.yaml
+redteam-run.log
+results.json
+.promptfoo/
